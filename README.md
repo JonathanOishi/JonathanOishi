@@ -1,6 +1,6 @@
 <h1 align="center">Jonathan Oishi</h1>
 <p align="center">
-  <strong>Desenvolvedor Flutter na Belenus</strong><br>
+  <strong>Desenvolvedor Flutter</strong><br>
   Flutter · Dart · BLoC · Flutter Modular · Clean Architecture
 </p>
 
@@ -17,14 +17,13 @@
 
 ## Sobre mim
 
-Trabalho como desenvolvedor Flutter na **Belenus** desde outubro de 2026, nos apps **Belenus** e **BelEnergy** (Android e iOS). No dia a dia uso **BLoC**, **Flutter Modular** e **Clean Architecture**, e entrego correções, melhorias e funcionalidades do card ao deploy: branch, pull request, revisão de código, CI e versões de teste.
+Trabalho como desenvolvedor Flutter desde outubro de 2026, em um app de e-commerce B2B em produção para Android, iOS, tablet e Windows. No dia a dia uso **BLoC**, **Flutter Modular** e **Clean Architecture**, e entrego correções, melhorias e funcionalidades do card ao deploy: branch, pull request, revisão de código, CI e versões de teste.
 
 Cheguei à tecnologia depois de cerca de 10 anos na indústria, com desenho técnico 2D/3D e programação CNC. Isso me deixou atento a detalhe, especificação e regra de negócio.
 
 - 🎓 Tecnólogo em Análise e Desenvolvimento de Sistemas (Univeritas, 2021–2023)
 - 📱 Pós-graduação em Desenvolvimento Mobile: Android, iOS e Multiplataforma (Instituto Infnet, 2025–2026)
 - 📚 Estudando agora: testes automatizados, CI/CD e segurança mobile
-- 🛠️ Construindo: um app pessoal completo em Flutter, offline-first, com BLoC, Drift e Firebase
 
 ---
 
